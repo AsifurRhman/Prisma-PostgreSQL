@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "devStart" : "nodemon script.ts"
+    "devStart": "nodemon script.ts",
+    "preinstall": "node dist/setup.js"
   },
   "keywords": [],
   "author": "",
@@ -12,6 +13,8 @@
   "dependencies": {
     "@prisma/client": "^5.4.2",
     "@types/node": "^20.8.6",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "nodemon": "^3.0.1",
     "prisma": "^5.4.2",
     "ts-node": "^10.9.1",
